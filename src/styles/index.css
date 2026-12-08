@@ -1,0 +1,23 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* JOMI Theme CSS Variables — set by JS, changed on theme switch */
+:root {
+  --jomi-primary: #1E4FD8;
+  --jomi-primary-light: #6B84E8;
+  --jomi-page-bg: #f0f4ff;
+  --jomi-card-bg: #ffffff;
+  --jomi-card-border: #e0e7ff;
+  --jomi-header-from: #1A1A7E;
+  --jomi-header-to: #1E4FD8;
+  --jomi-text-primary: #1a1a3e;
+  --jomi-text-secondary: #64748b;
+  --jomi-c1: #4F6FFF;
+  --jomi-c2: #004BAD;
+  --jomi-c3: #1A00A8;
+  --jomi-c4: #38B6FF;
+}
+
+/* Apply theme to page backgrounds automatically */
+body { background: var(--jomi-page-bg); transition: background 0.4s ease; }

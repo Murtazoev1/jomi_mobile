@@ -2,7 +2,7 @@ import { getApiKey } from './db';
 
 export type ChatMsg = { role: 'user' | 'assistant'; text: string };
 
-const MODEL = 'gemini-2.5-flash';
+const MODEL = 'gemini-3.5-flash-lite';
 
 // Gemini needs the history to start with a user turn (drops the greeting bubble).
 function normalize(messages: ChatMsg[]): ChatMsg[] {
